@@ -1,0 +1,13 @@
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+# Generated experiment outputs
+/results/
+/logs/
+/videos/
+
+# Separate upstream Git checkout
+/upstream/
